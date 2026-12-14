@@ -25,11 +25,16 @@ Everyone signs in to the same app and sees the pages for their role.
 
 ## Running it
 
-The whole app is a single `index.html` file with no build step. Open it in a browser, or serve the folder:
+The app is a static site. Sign-in, the database, and files live on Supabase. Hosting is Cloudflare Pages. [SETUP.md](SETUP.md) walks through creating those accounts, where each key goes, and inviting a parent. Children do not get their own login. A parent uses **Practice as** to open a child’s practice screen.
+
+For local development, copy `.env.example` to `.env` and fill in the Supabase URL and anon key:
 
 ```bash
-npx serve .
+npm install
+npm run dev
 ```
+
+`npm test` checks that the sample studio still round-trips into database rows. `npm run test:rls` checks that one parent cannot read another family’s children, payments, chat, or lessons. That test needs PostgreSQL on this machine.
 
 ## License
 

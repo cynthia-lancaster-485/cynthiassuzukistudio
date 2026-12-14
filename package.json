@@ -1,0 +1,19 @@
+{
+  "name": "cynthias-suzuki-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node scripts/test-snapshot.mjs",
+    "test:rls": "bash scripts/run-rls.sh",
+    "seed": "node scripts/seed.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.86.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}
